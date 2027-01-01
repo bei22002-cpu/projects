@@ -1,6 +1,6 @@
 # Projects
 
-One page linking my 36 AI Skills Studio practice projects, built with AI (Grok).
+One page linking my 36 AI Skills Studio practice projects, built with AI (Grok), plus a game built with Claude.
 
 **Live:** https://bei22002-cpu.github.io/projects/
 
